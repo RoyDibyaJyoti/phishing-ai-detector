@@ -17,7 +17,7 @@
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/phishing-ai-detector.git
+git clone https://github.com/RoyDibyaJyoti/phishing-ai-detector.git
 cd phishing-ai-detector
 
 # 2. Install Ollama (if not installed)
