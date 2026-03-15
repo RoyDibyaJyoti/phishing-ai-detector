@@ -1,0 +1,234 @@
+{
+  "phishing_emails": {
+    "passed": 5,
+    "failed": 0,
+    "tests": [
+      {
+        "name": "PayPal Account Suspension",
+        "score": 90.0,
+        "verdict": "\ud83d\udd34 PHISHING",
+        "passed": true,
+        "indicators": [
+          "Urgency",
+          "Suspicious URL"
+        ]
+      },
+      {
+        "name": "Bank Security Alert",
+        "score": 95.0,
+        "verdict": "\ud83d\udd34 PHISHING",
+        "passed": true,
+        "indicators": [
+          "Suspicious URL",
+          "Request for sensitive info"
+        ]
+      },
+      {
+        "name": "Amazon Order Scam",
+        "score": 90.0,
+        "verdict": "\ud83d\udd34 PHISHING",
+        "passed": true,
+        "indicators": [
+          "Suspicious URL",
+          "Urgency"
+        ]
+      },
+      {
+        "name": "IRS Tax Refund",
+        "score": 90.0,
+        "verdict": "\ud83d\udd34 PHISHING",
+        "passed": true,
+        "indicators": [
+          "Suspicious URL",
+          "Request for SSN"
+        ]
+      },
+      {
+        "name": "Netflix Payment Failed",
+        "score": 90.0,
+        "verdict": "\ud83d\udd34 PHISHING",
+        "passed": true,
+        "indicators": [
+          "Urgency",
+          "Suspicious URL"
+        ]
+      }
+    ]
+  },
+  "phishing_urls": {
+    "passed": 6,
+    "failed": 0,
+    "tests": [
+      {
+        "name": "PayPal Typosquatting",
+        "url": "http://paypa1.com/verify",
+        "score": 80.0,
+        "verdict": "\ud83d\udfe1 SUSPICIOUS",
+        "passed": true,
+        "warnings": []
+      },
+      {
+        "name": "Amazon Typosquatting",
+        "url": "http://amaz0n-tracking.net/track",
+        "score": 90.0,
+        "verdict": "\ud83d\udd34 MALICIOUS",
+        "passed": true,
+        "warnings": []
+      },
+      {
+        "name": "IP Address URL",
+        "url": "http://185.234.72.19/login",
+        "score": 80.0,
+        "verdict": "\ud83d\udfe1 SUSPICIOUS",
+        "passed": true,
+        "warnings": []
+      },
+      {
+        "name": "Suspicious TLD",
+        "url": "http://paypal-verify.tk/login",
+        "score": 90.0,
+        "verdict": "\ud83d\udfe1 SUSPICIOUS",
+        "passed": true,
+        "warnings": []
+      },
+      {
+        "name": "URL Obfuscation (@)",
+        "url": "http://paypal.com@evil-site.com/login",
+        "score": 95.0,
+        "verdict": "\ud83d\udd34 MALICIOUS",
+        "passed": true,
+        "warnings": []
+      },
+      {
+        "name": "Too Good To Be True",
+        "url": "http://claim-prize-1million.xyz/collect",
+        "score": 80.0,
+        "verdict": "\ud83d\udfe1 SUSPICIOUS",
+        "passed": true,
+        "warnings": []
+      }
+    ]
+  },
+  "combined": {
+    "passed": 3,
+    "failed": 0,
+    "tests": [
+      {
+        "name": "PayPal Phishing + URL",
+        "score": 90.0,
+        "verdict": "\ud83d\udd34 HIGH RISK - PHISHING LIKELY",
+        "passed": true,
+        "method": "llama3.2"
+      },
+      {
+        "name": "Bank Alert + Multiple URLs",
+        "score": 85.0,
+        "verdict": "\ud83d\udd34 HIGH RISK - PHISHING LIKELY",
+        "passed": true,
+        "method": "llama3.2"
+      },
+      {
+        "name": "Amazon Scam + Tracking URL",
+        "score": 90.0,
+        "verdict": "\ud83d\udd34 HIGH RISK - PHISHING LIKELY",
+        "passed": true,
+        "method": "llama3.2"
+      }
+    ]
+  },
+  "false_positives": {
+    "passed": 11,
+    "failed": 0,
+    "tests": [
+      {
+        "name": "Team Meeting",
+        "score": 0.0,
+        "verdict": "\ud83d\udfe2 SAFE",
+        "passed": true,
+        "indicators": []
+      },
+      {
+        "name": "Password Reset (Legit)",
+        "score": 25.0,
+        "verdict": "\ud83d\udfe2 SAFE",
+        "passed": true,
+        "indicators": [
+          "Legitimate password reset pattern detected"
+        ]
+      },
+      {
+        "name": "Newsletter",
+        "score": 20.0,
+        "verdict": "\ud83d\udfe1 SUSPICIOUS",
+        "passed": true,
+        "indicators": [
+          "Suspicious URL",
+          "Impersonation of brand"
+        ]
+      },
+      {
+        "name": "Invoice",
+        "score": 15.0,
+        "verdict": "\ud83d\udfe2 SAFE",
+        "passed": true,
+        "indicators": [
+          "Legitimate transaction email pattern"
+        ]
+      },
+      {
+        "name": "Google Search",
+        "url": "https://www.google.com/search?q=python",
+        "score": 5.0,
+        "verdict": "\ud83d\udfe2 SAFE",
+        "passed": true,
+        "warnings": []
+      },
+      {
+        "name": "GitHub Repo",
+        "url": "https://github.com/user/repo",
+        "score": 5.0,
+        "verdict": "\ud83d\udfe2 SAFE",
+        "passed": true,
+        "warnings": []
+      },
+      {
+        "name": "Zoom Meeting",
+        "url": "https://zoom.us/j/123456789",
+        "score": 5.0,
+        "verdict": "\ud83d\udfe2 SAFE",
+        "passed": true,
+        "warnings": []
+      },
+      {
+        "name": "Google Doc",
+        "url": "https://docs.google.com/document/d/abc123",
+        "score": 5.0,
+        "verdict": "\ud83d\udfe2 SAFE",
+        "passed": true,
+        "warnings": []
+      },
+      {
+        "name": "Amazon Product",
+        "url": "https://www.amazon.com/dp/B08N5WRWNW",
+        "score": 5.0,
+        "verdict": "\ud83d\udfe2 SAFE",
+        "passed": true,
+        "warnings": []
+      },
+      {
+        "name": "Meeting + Zoom",
+        "score": 2.0,
+        "verdict": "\ud83d\udfe2 LOW RISK - APPEARS SAFE",
+        "passed": true,
+        "method": "llama3.2"
+      },
+      {
+        "name": "Doc Share + Google",
+        "score": 2.0,
+        "verdict": "\ud83d\udfe2 LOW RISK - APPEARS SAFE",
+        "passed": true,
+        "method": "llama3.2"
+      }
+    ]
+  }
+}
